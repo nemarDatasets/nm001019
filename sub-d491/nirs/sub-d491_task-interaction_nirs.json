@@ -1,0 +1,9 @@
+{
+  "TaskName": "interaction",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 16,
+  "NIRSSourceOptodeCount": 22,
+  "NIRSDetectorOptodeCount": 22,
+  "RecordingDuration": 94.848,
+  "RecordingType": "continuous"
+}
