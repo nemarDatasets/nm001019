@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Your turn, my turn. Neural synchrony during mother-infant proto-conversation.",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from mother-infant dyads during face-to-face proto-conversation. It was collected to examine neural synchrony between mother and infant during turn-taking interactions. The data are organized in BIDS format and released under CC-BY-4.0.",
+  "description": "Processed functional near-infrared spectroscopy (fNIRS) data from mother-infant dyads during proto-conversation, used to study interpersonal neural synchrony. This BIDS-NIRS (SNIRF) copy of an OSF release contains processed HbO and HbR time series for 132 participants from 71 dyads, about 90 s each. Raw recordings are not public, so the dataset is a derivative.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {},
     "Trinh Nguyen": {
@@ -34,7 +34,7 @@
       "term": "proto-conversation"
     },
     {
-      "term": "social interaction"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -68,5 +68,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d718a518ef89b2e52518949a1ff458f481ec91e46b69d5fbd755087ebeea5fcc"
+  "methods_description": "Mother and infant were recorded at the same time with two NIRSport 8-8 devices (NIRx) in tandem, at 760 and 850 nm and a 7.81 Hz sampling rate, with 22 channels per participant. Data were processed with Homer 2-based MATLAB functions: conversion to optical density, wavelet motion correction, channel rejection, 0.01-0.5 Hz band-pass filtering, and conversion to HbO and HbR concentration changes with the modified Beer-Lambert law.",
+  "source_hash": "1bacc574fed0f057ead0a30e282ffe45ca4bea986c92aae8633a0d49219942f9"
 }
