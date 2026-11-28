@@ -1,3 +1,8 @@
+1.0.2 2026-11-28
+  - SNIRF files: probe/wavelengths set to the placeholder [0, 0] (the source states no wavelengths) so that readers which require the field can open the files.
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
+  - SNIRF files: converter-written dataUnit removed (the source states no unit).
+  - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.1 2026-11-28
   - DatasetType set to derivative: the release holds processed HbO/HbR, not raw recordings; upstream processing quoted in GeneratedBy and README.
   - EthicsApprovals replaced by the verbatim sentence from the paper (it was duplicated).

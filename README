@@ -26,7 +26,7 @@ NEMAR BIDS-NIRS copy of a public data release (OSF project fx4ud), converted to 
 - The source labels its channels Chn01 to Chn22 and stores no source-detector pairing and no optode positions. In this copy channel Chn<k> is written as S<k>_D<k>: S<k> and D<k> are placeholder labels that index the source channel, not physical optodes. The optode counts in the *_nirs.json sidecars (22/22) count these placeholders; the paper reports 8 sources and 8 detectors per probe set.
 - Channels that the depositors rejected are NaN in the release and are omitted from the recording; the channel number in the name is the source channel number.
 - optodes.tsv coordinates are n/a.
-- Units: the release files do not state a unit. The paper says the data were converted to "changes (uMol)". channels.tsv units are n/a. The dataUnit field inside the SNIRF files reads "M"; it was written by the converter and is not a statement of the source.
+- Units: the release files do not state a unit. The paper says the data were converted to "changes (uMol)". channels.tsv units are n/a.
 
 ## Source and licence
 
@@ -42,5 +42,9 @@ NEMAR BIDS-NIRS copy of a public data release (OSF project fx4ud), converted to 
 ## Conversion notes
 
 - FieldTrip .mat (HDF5) segments were written to SNIRF as processed HbO/HbR (dataType 99999) without any further signal processing.
-- No wavelengths are stored in the SNIRF files because the release holds concentrations, not intensities; readers that require wavelengths (for example mne.io.read_raw_snirf) will not open them, h5py or a SNIRF library will.
 - Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).
+## SNIRF container notes
+- `/nirs/probe/wavelengths` holds `[0, 0]`. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example `mne.io.read_raw_snirf`) require the field before they open a file of concentrations.
+- Optode positions are not given by the source and are stored as NaN in the SNIRF probe.
+- No `dataUnit` is stored: the source does not state the unit of the concentration values. A reader that assumes a default unit (MNE-Python assumes mol/l) applies its own assumption.
+- All 132 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
