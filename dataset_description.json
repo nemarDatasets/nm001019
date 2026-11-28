@@ -1,7 +1,7 @@
 {
   "Name": "Your turn, my turn. Neural synchrony during mother-infant proto-conversation.",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "Authors": [
@@ -10,7 +10,7 @@
     "Stefanie Hoehl"
   ],
   "EthicsApprovals": [
-    "Ethics The local Ethics Committee approved the study (reference no. 00352). The local Ethics Committee approved the study (reference no. 00352). (europepmc:PMC9985967 (doi:10.1098/rstb.2021.0488))"
+    "The local Ethics Committee approved the study (reference no. 00352). (Nguyen, Zimmer & Hoehl 2023, Phil. Trans. R. Soc. B, doi:10.1098/rstb.2021.0488, Ethics section; Europe PMC PMC9985967)"
   ],
   "ReferencesAndLinks": [
     "https://osf.io/fx4ud",
@@ -21,5 +21,15 @@
       "URL": "https://osf.io/fx4ud"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the OSF release (https://osf.io/fx4ud) and the associated paper (doi:10.1098/rstb.2021.0488).",
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "Processed HbO/HbR as released by the depositors (OSF folder 'fNIRS data/processed fNIRS data'); this copy converts the released processed files, not a raw recording. Processing as described in the associated paper (doi:10.1098/rstb.2021.0488, Methods): 'fNIRS measurements were processed using MATLAB-based functions derived from Homer 2. Raw data were converted into optical density. Next, optical density data were motion-corrected with a wavelet-based algorithm with an interquartile range of 0.5. Motion-corrected time series were further visually inspected during a quality check procedure. Before continuing, we removed 22.87% of the channels from both mother and child from further analyses due to bad signal-to-noise ratio and motion artefacts. Then, slow drifts and physiological noise were removed from the signals using a band-pass second-order Butterworth filter with 0.01 and 0.5 Hz cut-offs. Based on the modified Beer-Lambert law, we converted the filtered data to changes (uMol) in HbO and HbR.' The paper also states that the raw fNIRS data cannot be archived publicly."
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS converter",
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for a NEMAR BIDS release; no signal processing added."
+    }
+  ]
 }

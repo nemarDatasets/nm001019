@@ -1,2 +1,7 @@
+1.0.1 2026-11-28
+  - DatasetType set to derivative: the release holds processed HbO/HbR, not raw recordings; upstream processing quoted in GeneratedBy and README.
+  - EthicsApprovals replaced by the verbatim sentence from the paper (it was duplicated).
+  - channels.tsv units changed from M to n/a (the release states no unit); placeholder channel labels and the untested SNIRF dataUnit documented in README.
+  - README rewritten from the source.
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
