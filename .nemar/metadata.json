@@ -1,9 +1,42 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "Your turn, my turn. Neural synchrony during mother-infant proto-conversation.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from mother-infant dyads during face-to-face proto-conversation. It was collected to examine neural synchrony between mother and infant during turn-taking interactions. The data are organized in BIDS format and released under CC-BY-4.0.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Trinh Nguyen": {
+      "orcid": "0000-0003-0420-2147"
+    },
+    "Lucie Zimmer": {
+      "orcid": "0000-0002-5766-2991"
+    },
+    "Stefanie Hoehl": {
+      "orcid": "0000-0003-0472-0374"
+    }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "neural synchrony"
+    },
+    {
+      "term": "mother-infant interaction"
+    },
+    {
+      "term": "proto-conversation"
+    },
+    {
+      "term": "social interaction"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1098/rstb.2021.0488",
@@ -21,14 +54,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Your turn, my turn. Neural synchrony during mother-infant proto-conversation.",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "42.43 MB (131 files)"
   ],
@@ -38,32 +68,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset investigating neural synchrony between mothers and infants during face-to-face proto-conversation, the turn-taking, reciprocal interaction typical of early communication. The data accompany the publication 'Your turn, my turn. Neural synchrony in mother-infant proto-conversation' (Nguyen et al., Philosophical Transactions of the Royal Society B, 2023, doi:10.1098/rstb.2021.0488) and were originally released on OSF (https://osf.io/fx4ud). Recordings are stored in SNIRF format with BIDS sidecar files. The recordings support research on interpersonal brain synchrony and early social development. The original publication (doi:10.1098/rstb.2021.0488) is the source reference for this dataset.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "neural synchrony"
-    },
-    {
-      "term": "mother-infant interaction"
-    },
-    {
-      "term": "infant"
-    },
-    {
-      "term": "proto-conversation"
-    },
-    {
-      "term": "social interaction"
-    }
-  ],
-  "source_hash": "3ef4518fb9b44bd03b5335e7b544776dc01590dd3aa197e3c0280218e911d08f"
+  "source_hash": "d718a518ef89b2e52518949a1ff458f481ec91e46b69d5fbd755087ebeea5fcc"
 }
