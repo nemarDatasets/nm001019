@@ -18,6 +18,7 @@ NEMAR BIDS-NIRS copy of a public data release (OSF project fx4ud), converted to 
 - 71 dyad files are in the release; a participant is converted when at least one channel has finite HbO and HbR for the whole segment (132 of 142).
 - Subject labels are sub-d<dyad><1|2> for sub1/sub2 of each dyad file. The release files do not say which of sub1/sub2 is the mother and which is the infant, so no role column is given.
 - The release does not name the experimental condition of trial 002. The BIDS task label `interaction` was chosen for this copy and is not a source term.
+- Overlap with another NEMAR dataset: 51 of the 71 release files are byte-identical (same MD5) to files in the folder fNIRS_FP (free play) of the companion OSF project sr6hf (NEMAR nm001041, same study cohort), and 4 are identical to files in its folder fNIRS_DW. In that project's own scripts data_trial.sub1 is read as the infant and data_trial.sub2 as the mother.
 - Other release content (wavelet coherence results, connectivity tables, vocalisation turn-taking logs, R/MATLAB scripts) is not included; see the OSF project.
 
 ## Channels, optodes and units
