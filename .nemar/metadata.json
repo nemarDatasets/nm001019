@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Your turn, my turn. Neural synchrony during mother-infant proto-conversation.",
-  "description": "Processed functional near-infrared spectroscopy (fNIRS) data from mother-infant dyads during face-to-face proto-conversation, used to study neural synchrony between mother and infant. The dataset contains 132 recordings of oxygenated and deoxygenated haemoglobin (HbO/HbR) time series, each about 90 s long, from 71 dyad files. It is a BIDS-NIRS (SNIRF) conversion of a public OSF release. Raw recordings are not public, so the data are derivatives.",
-  "methods_description": "Mother and infant were recorded simultaneously with two NIRSport 8-8 devices (NIRx) in tandem, at 760 and 850 nm and a 7.81 Hz sampling rate, with 22 measurement channels per participant. Depositors processed the data with Homer2-derived MATLAB functions: conversion to optical density, wavelet motion correction, channel rejection, 0.01-0.5 Hz band-pass filtering, and conversion to HbO/HbR through the modified Beer-Lambert law.",
+  "description": "Processed functional near-infrared spectroscopy (fNIRS) data from mother-infant dyads during proto-conversation, studying neural synchrony between mother and child. The dataset contains HbO and HbR haemoglobin time series (about 90 s per participant, 132 recordings from 71 dyad files) converted to BIDS-NIRS (SNIRF) from a public OSF release. Raw recordings are not public, so this is a derivative dataset based on the depositors' preprocessed data.",
+  "methods_description": "Data were recorded with two NIRSport 8-8 devices (NIRx) in tandem, at 760 and 850 nm and 7.81 Hz, with 22 measurement channels per probe set. Preprocessing used Homer2-derived MATLAB functions: conversion to optical density, wavelet motion correction, visual quality check, band-pass Butterworth filtering (0.01-0.5 Hz), and conversion to HbO/HbR using the modified Beer-Lambert law.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,7 +35,14 @@
       "term": "proto-conversation"
     },
     {
-      "term": "hemoglobin"
+      "term": "Infant",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
+    },
+    {
+      "term": "Mother-Child Relations",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009034"
     }
   ],
   "related_identifiers": [
@@ -61,13 +68,14 @@
     "nirs"
   ],
   "sizes": [
-    "42.43 MB (131 files)"
+    "85.11 MB (261 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bcf05815457b2b2e46013588a3c23941e5f40bfa8439641e8fce0ac452492ab4"
+  "source_hash": "348af00405c06756d84c0d0c91ee2facac74668c5ccb4fa3d0b5051479567013"
 }
