@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Your turn, my turn. Neural synchrony during mother-infant proto-conversation.",
-  "description": "Processed functional near-infrared spectroscopy (fNIRS) data from mother-infant dyads engaged in face-to-face proto-conversation, used to study neural synchrony during turn-taking. The release contains only depositor-processed oxy- and deoxyhaemoglobin (HbO/HbR) time series, because the raw recordings cannot be archived publicly. This copy is a BIDS-NIRS (SNIRF) conversion of the public OSF release, with one roughly 90 s segment for each of 132 participants.",
-  "methods_description": "Data were recorded with two NIRSport 8-8 devices (NIRx) in tandem, using wavelengths of 760 and 850 nm, a sampling rate of 7.81 Hz, and 22 measurement channels per participant. The depositors processed the data with Homer2-derived MATLAB functions. Processing consisted of conversion to optical density, wavelet-based motion correction, visual quality control, and band-pass filtering at 0.01-0.5 Hz. The filtered data were then converted to HbO and HbR concentration changes with the modified Beer-Lambert law.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public OSF release of processed functional near-infrared spectroscopy data from mother-infant dyads during proto-conversation. It contains HbO and HbR time series of about 90 s for 132 participants from 71 dyad files, which can be used to study interpersonal neural synchrony. Raw recordings are not public, so the dataset is a derivative of the depositors' processed data.",
+  "methods_description": "Data were recorded with two NIRSport 8-8 devices (NIRx) in tandem, at 760 and 850 nm and 7.81 Hz, with 22 measurement channels per participant. Preprocessing used Homer2-derived MATLAB functions: conversion to optical density, wavelet motion correction, a 0.01-0.5 Hz Butterworth band-pass filter, and conversion to HbO/HbR with the modified Beer-Lambert law. Channels with poor signal quality were removed.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,14 +35,10 @@
       "term": "proto-conversation"
     },
     {
-      "term": "Infant",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
+      "term": "hemoglobin"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -77,5 +73,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "fb76b8b1a21bb37c21fcdebc09c320b88716c1fe3e0b128f990cbbf4fe6b3528"
+  "source_hash": "ea26550616916c9265df311d86c98d6645a8c8fe600c991920c4ab6c160b052e"
 }
