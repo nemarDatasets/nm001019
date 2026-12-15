@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Your turn, my turn. Neural synchrony during mother-infant proto-conversation.",
-  "description": "Processed functional near-infrared spectroscopy (fNIRS) data from mother-infant dyads during proto-conversation, studying neural synchrony between mother and child. The dataset contains HbO and HbR haemoglobin time series (about 90 s per participant, 132 recordings from 71 dyad files) converted to BIDS-NIRS (SNIRF) from a public OSF release. Raw recordings are not public, so this is a derivative dataset based on the depositors' preprocessed data.",
-  "methods_description": "Data were recorded with two NIRSport 8-8 devices (NIRx) in tandem, at 760 and 850 nm and 7.81 Hz, with 22 measurement channels per probe set. Preprocessing used Homer2-derived MATLAB functions: conversion to optical density, wavelet motion correction, visual quality check, band-pass Butterworth filtering (0.01-0.5 Hz), and conversion to HbO/HbR using the modified Beer-Lambert law.",
+  "description": "Processed functional near-infrared spectroscopy (fNIRS) data from mother-infant dyads engaged in face-to-face proto-conversation, used to study neural synchrony during turn-taking. The release contains only depositor-processed oxy- and deoxyhaemoglobin (HbO/HbR) time series, because the raw recordings cannot be archived publicly. This copy is a BIDS-NIRS (SNIRF) conversion of the public OSF release, with one roughly 90 s segment for each of 132 participants.",
+  "methods_description": "Data were recorded with two NIRSport 8-8 devices (NIRx) in tandem, using wavelengths of 760 and 850 nm, a sampling rate of 7.81 Hz, and 22 measurement channels per participant. The depositors processed the data with Homer2-derived MATLAB functions. Processing consisted of conversion to optical density, wavelet-based motion correction, visual quality control, and band-pass filtering at 0.01-0.5 Hz. The filtered data were then converted to HbO and HbR concentration changes with the modified Beer-Lambert law.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,9 +40,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
     },
     {
-      "term": "Mother-Child Relations",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009034"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -77,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "348af00405c06756d84c0d0c91ee2facac74668c5ccb4fa3d0b5051479567013"
+  "source_hash": "fb76b8b1a21bb37c21fcdebc09c320b88716c1fe3e0b128f990cbbf4fe6b3528"
 }
