@@ -18,7 +18,8 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://osf.io/fx4ud"
+      "URL": "https://osf.io/fx4ud",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the OSF release (https://osf.io/fx4ud) and the associated paper (doi:10.1098/rstb.2021.0488).",
